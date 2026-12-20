@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shantanu Food Love – Menu</title>
+<meta name="claude:search" content="Menu website for Shantanu Food Love, a pure vegetarian restaurant in Vrindavan. Browse paneer, potato and gravy dishes, cashew and kofta, vegetables and mushroom, add dishes to an order, send it on WhatsApp, and call to reserve a table. Styled like a painted signboard in black and white. A restaurant menu template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--ink:#000000;--panel:#F2F2F2;--line:#00000040;--veg:#1E7A3C;--red:#B3261E;--muted:#555555;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000000;--ink:#FFFFFF;--panel:#161616;--line:#FFFFFF40;--veg:#5FD08A;--red:#FF8A80;--muted:#B5B5B5}}
+:root[data-theme="dark"]{--bg:#000000;--ink:#FFFFFF;--panel:#161616;--line:#FFFFFF40;--veg:#5FD08A;--red:#FF8A80;--muted:#B5B5B5}
+html{scroll-padding-top:110px;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.55 Figtree,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:52px 0 28px;border-bottom:4px double var(--ink)}
+h1{font:400 clamp(2.8rem,12vw,6.5rem)/.92 "Rozha One",Georgia,serif;margin:0}
+.logo{display:block;width:110px;height:auto;background:#fff;border-radius:50%;padding:6px;margin:0 0 18px}
+.tag{margin:16px 0 0;font-size:1.15rem;font-weight:500;max-width:34ch}
+.info{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:18px;font-size:.95rem;color:var(--muted)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;padding:12px 0;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto}
+button,.btn{font:inherit;cursor:pointer;color:var(--ink);background:none;border:2px solid var(--ink);border-radius:999px;padding:6px 16px;white-space:nowrap}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+section{padding:34px 0 6px}
+h2{font:400 2rem/1.1 "Rozha One",Georgia,serif;margin:0 0 14px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:12px 0;border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:10px}
+.dot{flex:none;width:14px;height:14px;border:2px solid var(--veg);display:grid;place-items:center}
+.dot::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--veg)}
+.name{font-weight:700}
+.lead{flex:1;border-bottom:2px dotted var(--line);min-width:12px;transform:translateY(3px)}
+.price{font-weight:700;font-variant-numeric:tabular-nums}
+.add{padding:2px 14px;font-weight:700;flex:none}
+.qty{display:inline-flex;align-items:center;gap:8px;flex:none}
+.qty button{width:28px;height:28px;padding:0;border-radius:50%}
+.cart{background:var(--panel);border:2px solid var(--ink);border-radius:10px;padding:8px 18px 18px;margin-top:40px}
+.cart .tot{display:flex;justify-content:space-between;font-weight:700;font-size:1.2rem;border-top:2px solid var(--ink);padding-top:10px;margin-top:6px}
+.cart .empty{color:var(--muted);padding:10px 0}
+input,textarea{font:inherit;resize:vertical;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:10px 12px;width:100%;margin-top:6px}
+label{display:block;font-weight:700;margin-top:12px}
+.btn{display:block;width:100%;text-align:center;background:var(--ink);color:var(--bg);font-weight:700;font-size:1.1rem;padding:14px;border-radius:8px;margin-top:16px;text-decoration:none}
+.err{color:var(--red);font-weight:700;font-size:.9rem;margin:6px 0 0}
+footer{margin-top:44px;padding:26px 0 48px;border-top:4px double var(--ink);font-size:.95rem}
+footer p{margin:4px 0}footer a{color:var(--ink);font-weight:700}
+[hidden]{display:none!important}
+.steps{list-style:none;margin:14px 0;padding:0}.steps li{padding:8px 0;color:var(--muted)}.steps li::before{content:"○ "}.steps li.done::before{content:"✓ "}.steps li.done,.steps li.now{color:var(--ink);font-weight:700}
+.note{color:var(--muted);margin:0 0 10px}.flt{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.oc .meta{margin:2px 0;color:var(--muted)}.oc ul{margin:6px 0}.oc li{border:0;padding:2px 0}.oc a{color:var(--ink)}.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.badge{font-size:.8rem;font-weight:700;border:1.5px solid var(--ink);border-radius:4px;padding:0 6px;margin-left:8px}.badge.new{background:var(--ink);color:var(--bg)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img class="logo" src="data:image/webp;base64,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" alt="Shantanu Food Love logo" width="110" height="116">
+  <h1>Shantanu<br>Food Love</h1>
+  <p class="tag">Pure vegetarian combo meals, made fresh in Vrindavan.</p>
+  <div class="info"><span>Goura Nagar Colony, Vrindavan</span><span>Reservations: <a href="tel:+917599983372">7599983372</a></span></div>
+</div></header>
+<nav aria-label="Menu sections"><div class="wrap" id="tabs"></div></nav>
+<main class="wrap" id="menu"></main>
+<main class="wrap" id="admin" hidden></main>
+<div class="wrap">
+<div class="cart" id="cart"></div>
+</div>
+<footer><div class="wrap">
+  <p><strong>Shantanu Food Love</strong>, Goura Nagar Colony, Vrindavan</p>
+  <p>Reservations: <a href="tel:+917599983372">+91 75999 83372</a></p>
+  <p>Prices in rupees. Please tell us about any allergies when you order.</p>
+  <p><button data-t="Admin" style="border:0;padding:0;text-decoration:underline;font-size:.9rem">Staff login</button></p>
+</div></footer>
+<script>
+var MENU=[
+["Light Meals",[["Gujarati Sabji + 5 Tawa Roti",110],["Kathod Sabji + 5 Tawa Roti",110],["Gujarati Dal + Rice",110],["DalFry + 5 Tawa Roti",110],["Veg. Pulao + Dahi",110],["Dalfry + Rice",110],["Punjabi Kadhi + Rice",120]]],
+["Medium Meals",[["Rajama Masala + Rice",110],["Chana Masala + Rice",110],["Paneer Sabji + Rice",120],["Chole Chana + 2 Kulcha",120],["Chole Chana + 5 Puri",120],["Chole Chana + 2 Bhature",130],["Aloo Bhaji + 5 Puri",130]]],
+["Paratha Combos",[["Dahi + 3 Paratha",110],["Raita + 3 Paratha",110],["Chole Chana + 3 Paratha",110],["Dal Makhani + 3 Paratha",120],["Paneer Sabji + 3 Paratha",120],["Aloo Sabji + 3 Thepala + Dahi",130]]],
+["Chinese Combos",[["Hakka Noodles + Fried Rice",150],["Manchurian Dry + Fried Rice",150],["Manchurian Dry + Schezwan Rice",150],["Manchurian Dry + Hakka Noodles",150],["Manchurian + Fry Rice + Hakka Noodles",150]]],
+["Extras",[["Dahi",20],["Paratha (2 Pcs)",40],["Tawa Roti (2 Pcs)",24],["Papad",10],["Dry Kachori (1 Pcs)",20],["Butter Milk",20],["Gulab Jamun (1 Pcs)",20],["3 Paratha in lieu of 5 Tawa Roti",15],["3 Thepala in lieu of 5 Tawa Roti",30]]]
+];
+var cart={},cur="All",tabs=document.getElementById("tabs"),menu=document.getElementById("menu"),cartEl=document.getElementById("cart"),form={name:"",phone:"",table:"",notes:""},err="";
+function id(c,i){return c+"-"+i}
+function drawTabs(){var n=lines().reduce(function(a,l){return a+l.q},0),T=["All"].concat(MENU.map(function(m){return m[0]}));T.splice(1,0,"Order");tabs.innerHTML=T.map(function(t){return '<button data-t="'+t+'" aria-pressed="'+(cur===t)+'">'+(t==="Order"?"Your Order"+(n?" ("+n+")":""):t==="Admin"?"Admin"+(newN()?" ("+newN()+")":""):t)+'</button>'}).join("")}
+function show(){cartEl.parentNode.hidden=cur!=="Order";adminEl.hidden=cur!=="Admin";if(cur==="Admin")drawAdmin()}
+function ctl(k){var q=cart[k]?cart[k].q:0;return q?'<span class="qty"><button data-d="'+k+'" aria-label="Remove one">−</button><b>'+q+'</b><button data-i="'+k+'" aria-label="Add one">+</button></span>':'<button class="add" data-i="'+k+'">Add</button>'}
+function drawMenu(){if(cur==="Order"||cur==="Admin"){menu.innerHTML="";return}menu.innerHTML=MENU.map(function(m,c){if(cur!=="All"&&cur!==m[0])return"";return '<section><h2>'+m[0]+'</h2><ul>'+m[1].map(function(d,i){var k=id(c,i);return '<li><div class="row"><span class="dot" title="Vegetarian"></span><span class="name">'+d[0]+'</span><span class="lead"></span><span class="price">₹'+d[1]+'</span>'+ctl(k)+'</div></li>'}).join("")+'</ul></section>'}).join("")}
+function lines(){return Object.keys(cart).map(function(k){return cart[k]})}
+function drawCart(){if(placed){cartEl.innerHTML=tracker();return}var L=lines(),t=L.reduce(function(a,l){return a+l.q*l.p},0);
+cartEl.innerHTML='<section style="padding-top:18px"><h2>Your order</h2>'+(L.length?'<ul>'+L.map(function(l){return '<li><div class="row"><span class="name">'+l.q+' × '+l.n+'</span><span class="lead"></span><span class="price">₹'+l.q*l.p+'</span></div><div class="acts">'+ctl(l.k)+'<button data-x="'+l.k+'">Remove</button></div></li>'}).join("")+'</ul><div class="tot"><span>Total</span><span>₹'+t+'</span></div><label for="nm">Your name</label><input id="nm" value="'+form.name.replace(/"/g,"&quot;")+'" autocomplete="name"><label for="ph">Mobile number</label><input id="ph" inputmode="tel" value="'+form.phone.replace(/"/g,"&quot;")+'" autocomplete="tel"><label for="tb">Table number (leave empty for takeaway)</label><input id="tb" value="'+esc(form.table)+'"><label for="nt">Notes for the kitchen</label><textarea id="nt" rows="3" maxlength="300" placeholder="Less spicy, no onion, extra gravy...">'+esc(form.notes)+'</textarea>'+(err?'<p class="err">'+err+'</p>':'')+'<button class="btn" id="send">Send order on WhatsApp</button>':'<p class="empty">Nothing added yet. Tap Add on any dish.</p>')+'</section>'}
+function chg(k,n){var s=k.split("-"),d=MENU[s[0]][1][s[1]],q=(cart[k]?cart[k].q:0)+n;if(q<=0)delete cart[k];else cart[k]={k:k,n:d[0],p:d[1],q:q};drawTabs();drawMenu();drawCart()}
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var d=b.dataset;
+if(d.t){cur=d.t;drawTabs();drawMenu();show();window.scrollTo(0,0)}else if(d.i)chg(d.i,1);else if(d.d)chg(d.d,-1);else if(d.x){delete cart[d.x];drawTabs();drawMenu();drawCart()}else if(b.id==="send"){
+if(!form.name.trim()){err="Please enter your name.";drawCart();return}
+if(!/^(\+?91)?[6-9]\d{9}$/.test(form.phone.replace(/[\s-]/g,""))){err="Please enter a 10-digit mobile number.";drawCart();return}
+err="";var L=lines(),t=L.reduce(function(a,l){return a+l.q*l.p},0);
+var m="New order – Shantanu Food Love\n"+L.map(function(l){return l.q+" x "+l.n+" (₹"+l.q*l.p+")"}).join("\n")+"\nTotal: ₹"+t+"\nName: "+form.name+"\nPhone: "+form.phone+(form.table.trim()?"\nTable: "+form.table.trim():"\nTakeaway")+(form.notes.trim()?"\nKitchen note: "+form.notes.trim():"");
+window.open("https://wa.me/917599983372?text="+encodeURIComponent(m),"_blank","noopener");place(L,t)}else if(d.af){aF=d.af;drawAdmin()}else if(d.a)adm(d);else if(d.fresh){placed=null;drawCart()}else if(b.id==="lg")login();else if(d.out){authed=false;drawAdmin()}});
+cartEl.addEventListener("input",function(e){if(e.target.id==="nm")form.name=e.target.value;if(e.target.id==="ph")form.phone=e.target.value;if(e.target.id==="tb")form.table=e.target.value;if(e.target.id==="nt")form.notes=e.target.value});
+var adminEl=document.getElementById("admin"),db=null,user=null,isAdmin=false,placed=null,orders=[],stat={},aF="Active",unsub=null,STEPS=["Received","Preparing","Ready"];
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var authed=false,HASH="24cc66bf3a6d380bdea4a10010f74d88fa7a63dd115a2fad869df8438f6f83d2";
+function loginHTML(){return '<section><h2>Staff login</h2><label for="aid">Login ID</label><input id="aid" inputmode="numeric" autocomplete="username"><label for="apw">Password</label><input id="apw" type="password" autocomplete="current-password"><p class="err" id="aer" hidden>Wrong ID or password.</p><button class="btn" id="lg">Log in</button></section>'}
+async function login(){var i=document.getElementById("aid").value.trim()+"|"+document.getElementById("apw").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(i)),h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");if(h===HASH){authed=true;drawAdmin()}else document.getElementById("aer").hidden=false}
+function place(L,t){placed={no:"SFL-"+(100000+Math.floor(Math.random()*900000)),items:L.map(function(l){return{name:l.n,q:l.q,price:l.p}}),t:t,name:form.name,phone:form.phone,step:0,table:form.table.trim(),notes:form.notes.trim()};form.table="";form.notes="";cart={};drawTabs();drawMenu();drawCart();save(placed)}
+function tracker(){var p=placed;return '<section style="padding-top:18px"><h2>Order '+p.no+'</h2><p class="note">Total ₹'+p.t+'. '+(p.live?'Your order has reached the restaurant. This status changes when staff update it.':'Send the WhatsApp message so the restaurant gets your order.')+'</p>'+(p.cancelled?'<p class="err">The restaurant cancelled this order. Please call 7599983372.</p>':'')+(p.table?'<p class="note">Table: '+esc(p.table)+'</p>':'')+(p.notes?'<p class="note">Kitchen note: '+esc(p.notes)+'</p>':'')+'<ol class="steps">'+STEPS.map(function(s,i){return '<li class="'+(i<p.step||p.step===2?'done':i===p.step?'now':'')+'">'+s+'</li>'}).join('')+'</ol><ul>'+p.items.map(function(l){return '<li><div class="row"><span class="name">'+l.q+' × '+esc(l.name)+'</span><span class="lead"></span><span class="price">₹'+l.q*l.price+'</span></div></li>'}).join('')+'</ul><button class="btn" data-fresh="1">Start a new order</button></section>'}
+async function save(p){if(!db||!user)return;try{var uid=await user.id(),ref=db.doc("orders/"+uid),s=await ref.get(),list=(s.exists&&s.data().list)||[];await ref.set({list:list.concat([{no:p.no,created:Date.now(),name:p.name,phone:p.phone,table:p.table,notes:p.notes,total:p.t,items:p.items}]).slice(-30)});p.live=true;if(unsub)unsub();unsub=db.doc("statuses/"+p.no).onSnapshot(function(sn){if(placed!==p)return;var d=sn.exists?sn.data():null;p.step=d?Number(d.step)||0:0;p.cancelled=!!(d&&d.cancelled);if(cur==="Order")drawCart()},function(){});if(cur==="Order")drawCart()}catch(e){}}
+function so(o){var s=stat[o.no]||{};return{step:Number(s.step)||0,c:!!s.cancelled}}
+function newN(){return orders.filter(function(o){return !stat[o.no]}).length}
+function startAdmin(){db.collection("orders").onSnapshot(function(sn){var all=[];sn.docs.forEach(function(d){var l=d.data().list;if(Array.isArray(l))l.forEach(function(o){if(o&&o.no)all.push(o)})});orders=all.sort(function(a,b){return(b.created||0)-(a.created||0)});drawTabs();if(cur==="Admin")drawAdmin()},function(){});db.collection("statuses").onSnapshot(function(sn){stat={};sn.docs.forEach(function(d){stat[d.id]=d.data()});drawTabs();if(cur==="Admin")drawAdmin()},function(){})}
+function drawAdmin(){if(!authed){adminEl.innerHTML=loginHTML();return}var rows=orders.map(function(o){var s=so(o);return{o:o,s:s,done:!s.c&&s.step>=2}}).filter(function(r){return aF==="All"||(aF==="Active"&&!r.s.c&&!r.done)||(aF==="Done"&&r.done)||(aF==="Cancelled"&&r.s.c)});
+var h='<section><h2>Orders</h2><p class="note">'+(isAdmin?'New orders appear here as soon as they are placed.':'To load orders, open this page while signed in to Claude with the restaurant account.')+'</p><p><button data-out="1">Log out</button></p><div class="flt">'+["Active","Done","Cancelled","All"].map(function(f){return '<button data-af="'+f+'" aria-pressed="'+(aF===f)+'">'+f+'</button>'}).join('')+'</div>';
+h+=rows.length?'<ul>'+rows.map(function(r){var o=r.o,s=r.s,ph=String(o.phone||"").replace(/[^\d+]/g,""),lab=s.c?"Cancelled":STEPS[s.step],isNew=!stat[o.no],t=o.created?new Date(o.created).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):"";
+var acts=s.c?'<button data-o="'+esc(o.no)+'" data-a="reopen">Reopen</button>':r.done?'':'<button class="add" data-o="'+esc(o.no)+'" data-a="next">Mark: '+STEPS[s.step+1]+'</button><button data-o="'+esc(o.no)+'" data-a="cancel">Cancel order</button>';
+return '<li class="oc"><div class="row"><span class="name">'+esc(o.no)+'<span class="badge'+(isNew?' new':'')+'">'+(isNew?'New':lab)+'</span></span><span class="lead"></span><span class="price">₹'+(Number(o.total)||0)+'</span></div><p class="meta">'+esc(o.name)+', <a href="tel:'+esc(ph)+'">'+esc(o.phone)+'</a>'+(t?', placed at '+esc(t):'')+'. Status: '+lab+'.</p>'+(o.table?'<p class="meta"><b>Table: '+esc(o.table)+'</b></p>':'<p class="meta">Takeaway</p>')+(o.notes?'<p class="meta"><b>Kitchen note:</b> '+esc(o.notes)+'</p>':'')+'<ul>'+(Array.isArray(o.items)?o.items:[]).map(function(i){return '<li>'+(Number(i.q)||0)+' × '+esc(i.name)+'</li>'}).join('')+'</ul>'+(acts?'<div class="acts">'+acts+'</div>':'')+'</li>'}).join('')+'</ul>':'<p class="note">No orders here.</p>';
+adminEl.innerHTML=h+'</section>'}
+function adm(d){var o=orders.filter(function(x){return x.no===d.o})[0];if(!o)return;var s=so(o),n={step:s.step,cancelled:s.c};if(d.a==="next")n.step=Math.min(2,s.step+1);else if(d.a==="cancel")n.cancelled=true;else n.cancelled=false;stat[o.no]=n;drawTabs();drawAdmin();db.doc("statuses/"+o.no).set(n).catch(function(){})}
+(async function(){if(!window.claude)return;try{user=await claude.use("user")}catch(e){}try{db=await claude.use("db")}catch(e){}try{isAdmin=!!(db&&user&&await user.canEdit())}catch(e){}if(isAdmin)startAdmin();drawTabs()})();
+drawTabs();drawMenu();drawCart();show();
+</script>
+</body>
+</html>
